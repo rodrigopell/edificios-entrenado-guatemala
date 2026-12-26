@@ -1,0 +1,2 @@
+modelo,gpu,seg_por_paso,pasos,horas,unidades_colab
+SAM vit_h + LoRA,NVIDIA A100-SXM4-40GB,0.999,1728,0.479,2.6

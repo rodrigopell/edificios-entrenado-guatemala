@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "nombre": "entrenamiento_completo",
+    "uso": "zona de entrenamiento, modo completo",
+    "nota": "Alotenango a Chimaltenango"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -90.845,
+       14.455
+      ],
+      [
+       -90.705,
+       14.455
+      ],
+      [
+       -90.705,
+       14.7
+      ],
+      [
+       -90.845,
+       14.7
+      ],
+      [
+       -90.845,
+       14.455
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

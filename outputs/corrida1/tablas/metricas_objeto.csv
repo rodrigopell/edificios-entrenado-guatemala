@@ -1,0 +1,16 @@
+zona,referencia,modelo,huellas_pred,huellas_ref,aciertos,precision,exhaustividad,f1_objeto,exhaustividad_con_traslape
+los_lotes,cems,v1_dino_sam_sin_entrenar,25.0,130,8,0.32,0.062,0.103,
+los_lotes,cems,mrcnn,245.0,130,3,0.012,0.023,0.016,
+los_lotes,cems,mrcnn_sam_ajustado,240.0,130,6,0.025,0.046,0.032,
+los_lotes,cems,mrcnn_sam_original,232.0,130,4,0.017,0.031,0.022,
+los_lotes,overture,v1_dino_sam_sin_entrenar,98.0,295,29,0.296,0.098,0.148,
+los_lotes,overture,mrcnn,3381.0,295,45,0.013,0.153,0.024,
+los_lotes,overture,mrcnn_sam_ajustado,3392.0,295,48,0.014,0.163,0.026,
+los_lotes,overture,mrcnn_sam_original,2999.0,295,45,0.015,0.153,0.027,
+los_lotes,cems_todos,v1_dino_sam_sin_entrenar,,235,38,,0.162,,0.417
+los_lotes,cems_todos,mrcnn,,235,45,,0.191,,0.974
+los_lotes,cems_todos,mrcnn_sam_ajustado,,235,53,,0.226,,0.962
+los_lotes,cems_todos,mrcnn_sam_original,,235,52,,0.221,,0.949
+prueba_urbana,overture,mrcnn,21390.0,18632,1315,0.061,0.071,0.066,
+prueba_urbana,overture,mrcnn_sam_ajustado,20685.0,18632,1296,0.063,0.07,0.066,
+prueba_urbana,overture,mrcnn_sam_original,19354.0,18632,1398,0.072,0.075,0.074,

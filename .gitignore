@@ -1,0 +1,16 @@
+# Datos crudos, teselas, pesos y checkpoints: quedan en Google Drive, nunca en el repositorio
+*.tif
+*.tiff
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.zip
+teselas/
+checkpoints/
+pesos/
+local/
+.env
+*.env
+.ipynb_checkpoints/
+__pycache__/

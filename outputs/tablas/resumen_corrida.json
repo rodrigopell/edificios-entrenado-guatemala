@@ -1,0 +1,69 @@
+{
+  "modo": "completo",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "precision_mixta": "bfloat16",
+  "zona_entrenamiento": [
+    -90.845,
+    14.455,
+    -90.705,
+    14.7
+  ],
+  "zona_prueba": [
+    -90.8419,
+    14.4024,
+    -90.8122,
+    14.426
+  ],
+  "imagen_fecha": "2018-02-05",
+  "sam": "vit_h",
+  "lora_rango": 8,
+  "perfil": {
+    "max_teselas": 3500,
+    "max_validacion": 400,
+    "max_prueba_urbana": 600,
+    "sam_tipo": "vit_h",
+    "epocas_mrcnn": 16,
+    "lote_mrcnn": 4,
+    "epocas_sam": 2,
+    "lote_sam": 2,
+    "cajas_sam": 32,
+    "pasos_max_sam": 1000,
+    "epocas_desfase": 3,
+    "hilos_descarga": 16
+  },
+  "teselas": {
+    "entrenamiento": 2549,
+    "prueba_urbana": 578,
+    "validacion": 375
+  },
+  "etiquetas": {
+    "huellas_overture": 164590,
+    "filtro_temporal": "no aplicado",
+    "huellas_etiqueta": 164590,
+    "huellas_en_teselas": 146582,
+    "quitadas_por_verdor": 30304
+  },
+  "umbral_verdor": 0.12,
+  "umbrales": {
+    "mrcnn": 0.3,
+    "mrcnn_sam_ajustado": 0.3,
+    "mrcnn_sam_ajustado_verdor": 0.2,
+    "mrcnn_sam_original": 0.3,
+    "mrcnn_verdor": 0.3
+  },
+  "desfases_corregidos": 140,
+  "desfase_general_m": [
+    -0.875,
+    0.5
+  ],
+  "mejor_validacion": "mrcnn_verdor",
+  "huellas_los_lotes": {
+    "v1_dino_sam_sin_entrenar": 149,
+    "mrcnn": 1183,
+    "mrcnn_sam_ajustado": 1239,
+    "mrcnn_sam_original": 1120,
+    "mrcnn_verdor": 767,
+    "mrcnn_sam_ajustado_verdor": 1091
+  },
+  "fecha_corrida": "2026-12-25 19:01"
+}

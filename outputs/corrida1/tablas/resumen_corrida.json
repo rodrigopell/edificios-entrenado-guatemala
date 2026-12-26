@@ -1,0 +1,57 @@
+{
+  "modo": "completo",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "precision_mixta": "bfloat16",
+  "zona_entrenamiento": [
+    -90.845,
+    14.455,
+    -90.705,
+    14.7
+  ],
+  "zona_prueba": [
+    -90.8419,
+    14.4024,
+    -90.8122,
+    14.426
+  ],
+  "imagen_fecha": "2018-02-05",
+  "sam": "vit_h",
+  "lora_rango": 8,
+  "perfil": {
+    "max_teselas": 3500,
+    "max_validacion": 400,
+    "max_prueba_urbana": 600,
+    "sam_tipo": "vit_h",
+    "epocas_mrcnn": 8,
+    "lote_mrcnn": 4,
+    "epocas_sam": 2,
+    "lote_sam": 2,
+    "cajas_sam": 32,
+    "pasos_max_sam": 1000,
+    "epocas_desfase": 2,
+    "hilos_descarga": 16
+  },
+  "teselas": {
+    "entrenamiento": 2224,
+    "prueba_urbana": 578,
+    "validacion": 375
+  },
+  "etiquetas": {
+    "huellas_overture": 164590,
+    "filtro_temporal": "no aplicado",
+    "huellas_etiqueta": 164590
+  },
+  "umbrales": {
+    "mrcnn": 0.2,
+    "mrcnn_sam_ajustado": 0.2,
+    "mrcnn_sam_original": 0.2
+  },
+  "desfases_corregidos": 19,
+  "huellas_los_lotes": {
+    "v1_dino_sam_sin_entrenar": 149,
+    "mrcnn": 4855,
+    "mrcnn_sam_ajustado": 4865,
+    "mrcnn_sam_original": 4285
+  },
+  "fecha_corrida": "2026-12-25 04:16"
+}

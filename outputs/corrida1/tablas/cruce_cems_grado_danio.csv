@@ -1,0 +1,13 @@
+modelo,grado_cems,edificios_cems,tocados
+v1_dino_sam_sin_entrenar,Damaged,6,4
+v1_dino_sam_sin_entrenar,Destroyed,226,65
+v1_dino_sam_sin_entrenar,Possibly damaged,131,83
+mrcnn,Damaged,6,6
+mrcnn,Destroyed,226,223
+mrcnn,Possibly damaged,131,127
+mrcnn_sam_ajustado,Damaged,6,6
+mrcnn_sam_ajustado,Destroyed,226,213
+mrcnn_sam_ajustado,Possibly damaged,131,127
+mrcnn_sam_original,Damaged,6,6
+mrcnn_sam_original,Destroyed,226,217
+mrcnn_sam_original,Possibly damaged,131,121

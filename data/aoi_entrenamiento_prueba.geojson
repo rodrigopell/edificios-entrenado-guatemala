@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "nombre": "entrenamiento_prueba",
+    "uso": "zona de entrenamiento, modo prueba",
+    "nota": "Ciudad Vieja"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -90.775,
+       14.515
+      ],
+      [
+       -90.755,
+       14.515
+      ],
+      [
+       -90.755,
+       14.535
+      ],
+      [
+       -90.775,
+       14.535
+      ],
+      [
+       -90.775,
+       14.515
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

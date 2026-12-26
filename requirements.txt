@@ -1,0 +1,16 @@
+# Colab ya trae torch, torchvision, rasterio, geopandas, shapely, scikit-image, scipy, matplotlib y earthengine-api.
+# Versiones fijadas solo donde importa; el cuaderno instala las tres primeras.
+segment-anything==1.0
+overturemaps[geopandas]==2.2.0
+pandas<3
+torch>=2.3
+torchvision>=0.18
+rasterio>=1.3
+geopandas>=1.0
+shapely>=2.0
+scikit-image>=0.22
+scipy>=1.11
+matplotlib>=3.8
+pillow>=10
+requests>=2.31
+earthengine-api>=1.0   # opcional: filtro de Open Buildings Temporal 2018

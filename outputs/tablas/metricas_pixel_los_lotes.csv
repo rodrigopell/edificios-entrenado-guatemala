@@ -1,0 +1,13 @@
+zona,referencia,modelo,exactitud_global,iou_fondo,iou_edificio,miou,f1_fondo,f1_edificio,kappa,pixeles_ref_fondo,pixeles_ref_edificio
+los_lotes,cems,v1_dino_sam_sin_entrenar,0.991,0.991,0.21,0.6,0.996,0.347,0.343,4862178,40469
+los_lotes,cems,mrcnn,0.99,0.99,0.296,0.643,0.995,0.457,0.452,4862178,40469
+los_lotes,cems,mrcnn_sam_ajustado,0.99,0.99,0.302,0.646,0.995,0.464,0.459,4862178,40469
+los_lotes,cems,mrcnn_sam_original,0.991,0.991,0.303,0.647,0.995,0.465,0.46,4862178,40469
+los_lotes,cems,mrcnn_verdor,0.991,0.991,0.302,0.646,0.995,0.463,0.459,4862178,40469
+los_lotes,cems,mrcnn_sam_ajustado_verdor,0.99,0.99,0.312,0.651,0.995,0.476,0.471,4862178,40469
+los_lotes,overture,v1_dino_sam_sin_entrenar,0.991,0.991,0.29,0.64,0.995,0.45,0.445,22980444,225256
+los_lotes,overture,mrcnn,0.99,0.99,0.372,0.681,0.995,0.542,0.537,22980444,225256
+los_lotes,overture,mrcnn_sam_ajustado,0.99,0.99,0.377,0.684,0.995,0.548,0.543,22980444,225256
+los_lotes,overture,mrcnn_sam_original,0.99,0.99,0.376,0.683,0.995,0.546,0.541,22980444,225256
+los_lotes,overture,mrcnn_verdor,0.992,0.992,0.405,0.698,0.996,0.576,0.572,22980444,225256
+los_lotes,overture,mrcnn_sam_ajustado_verdor,0.991,0.991,0.403,0.697,0.995,0.575,0.57,22980444,225256

@@ -1,0 +1,4 @@
+modelo,gpu,seg_por_paso,pasos,horas,unidades_colab
+Mask R-CNN (mrcnn),NVIDIA A100-SXM4-40GB,0.621,4448,0.768,4.1
+Mask R-CNN (mrcnn_desfase),NVIDIA A100-SXM4-40GB,0.483,1112,0.149,0.8
+SAM vit_h + LoRA,NVIDIA A100-SXM4-40GB,1.036,1850,0.533,2.9
